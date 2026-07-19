@@ -4,7 +4,7 @@ This project is a full-stack AI-powered platform that transforms text, images, a
 
 ---
 
-## 🚀 Features
+## Features
 
 * **Text Summarization:** Extracts core insights from long-form content via Azure Language Service.
 * **Image OCR:** Extracts readable text from static image files using Azure Computer Vision.
@@ -13,7 +13,7 @@ This project is a full-stack AI-powered platform that transforms text, images, a
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -36,7 +36,7 @@ This project is a full-stack AI-powered platform that transforms text, images, a
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 .
@@ -46,7 +46,7 @@ This project is a full-stack AI-powered platform that transforms text, images, a
 
 ---
 
-## ⚙️ Environment Configuration
+## Environment Configuration
 
 Create a `.env` file in the root of both the `frontEnd` and `backEnd` folders.
 
@@ -78,7 +78,7 @@ VITE_API_URL=your_url
 
 ---
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the Project
 
